@@ -1,0 +1,78 @@
+# Keeps the generated parts of README.md up to date: the stats cards, the 3D
+# contribution graph and the latest Medium posts. Everything is built here and
+# committed in one commit, so the README never depends on a public server.
+name: Update README widgets
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # once a day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/readme-widgets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-widgets
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=dracula&hide_border=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=dracula&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # A failure here or in the Medium step skips only that widget for the day.
+      - name: Generate 3D contribution graph
+        id: contrib3d
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # The action writes ten themes; keep only the two the README shows.
+      - name: Keep the dark and light 3D themes
+        if: steps.contrib3d.outcome == 'success'
+        run: |
+          mkdir -p profile
+          mv profile-3d-contrib/profile-night-rainbow.svg profile/3d-contrib-dark.svg
+          mv profile-3d-contrib/profile-green-animate.svg profile/3d-contrib-light.svg
+          rm -rf profile-3d-contrib
+
+      - name: Update latest Medium posts
+        continue-on-error: true
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://medium.com/feed/@achkelvin"
+          retry_count: 3
+          skip_commit: true
+          enable_keepalive: false
+
+      - name: Commit updated widgets
+        run: |
+          rm -rf profile-3d-contrib
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile README.md
+          git commit -m "chore: update README widgets" || exit 0
+          git push
