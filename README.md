@@ -31,7 +31,20 @@
 | **Tools** | <img src="https://skillicons.dev/icons?i=figma,postman&theme=dark" alt="Figma, Postman" /> |
 | **Also used** | <img src="https://skillicons.dev/icons?i=cpp,swift&theme=dark" alt="C++, Swift" /> |
 
+## ✍️ Latest articles
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+Read more on [Medium](https://medium.com/@achkelvin).
+
 ## 📊 GitHub stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/3d-contrib-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/3d-contrib-light.svg" />
+  <img src="./profile/3d-contrib-dark.svg" alt="3D contribution graph of the past year, with commit, issue and pull request radar and a language ring" width="100%" />
+</picture>
 
 <p align="center">
   <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
