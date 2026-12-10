@@ -1,93 +1,45 @@
-<h1 align="center">Hi Good People, My name is Achmad Kelvin</h1>
-<h3 align="center">A Fresh Grad Bachelor of Engineering (Informatics Engineering), Software Engineer especially in Web Development.</h3>
-
-<picture>
- <source media="(prefers-color-scheme: dark)" srcset="[YOUR-DARKMODE-IMAG](https://media.licdn.com/dms/image/D4E16AQGm3lmPrf5a-A/profile-displaybackgroundimage-shrink_350_1400/0/1712067105927?e=1717632000&v=beta&t=uT9u2aZbGmVP-QUVj0xxj8OscoA0rdvWFoPFiA9ct4c)E">
- <source media="(prefers-color-scheme: light)" srcset="[YOUR-LIGHTMODE-IMAGE](https://media.licdn.com/dms/image/D4E16AQGm3lmPrf5a-A/profile-displaybackgroundimage-shrink_350_1400/0/1712067105927?e=1717632000&v=beta&t=uT9u2aZbGmVP-QUVj0xxj8OscoA0rdvWFoPFiA9ct4c)">
- <img alt="Cover Picture" src="[YOUR-DEFAULT-IMAGE](https://media.licdn.com/dms/image/D4E16AQGm3lmPrf5a-A/profile-displaybackgroundimage-shrink_350_1400/0/1712067105927?e=1717632000&v=beta&t=uT9u2aZbGmVP-QUVj0xxj8OscoA0rdvWFoPFiA9ct4c)">
-</picture>
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=achkelvin&label=Profile%20views&color=0e75b6&style=flat" alt="achkelvin" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=achkelvin&rank=SECRET,SSS,SS,S,AAA,AA,A,B&column=-1&theme=dracula&margin-w=15&margin-h=15&no-frame=true" alt="achkelvin" /></a> </p>
-
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=achkelvin&show_icons=true&theme=dracula&title_color=ff79c6&text_color=ffffff&bg_color=000000&hide_border=true&locale=en&layout=compact" alt="achkelvin" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=achkelvin&show_icons=true&theme=dracula&title_color=ff79c6&text_color=ffffff&bg_color=000000&hide_border=true&locale=en" alt="achkelvin" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=achkelvin&theme=dark" alt="achkelvin" /></p>
-
-<!-- <p align="left"> <a href="https://twitter.com/stra84ward" target="blank"><img src="https://img.shields.io/twitter/follow/stra84ward?logo=twitter&style=for-the-badge" alt="stra84ward" /></a> </p>
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/stra84ward" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="stra84ward" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/achkelvin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="achkelvin" height="30" width="40" /></a>
-<a href="https://instagram.com/achkelvin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="achkelvin" height="30" width="40" /></a>
-<a href="https://medium.com/@achkelvin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@achkelvin" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,100:ff79c6&height=220&section=header&text=Achmad%20Kelvin&fontSize=60&fontColor=282a36&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descSize=22&descAlignY=56&animation=fadeIn" alt="Achmad Kelvin, Full-Stack Web Developer" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a> 
-<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> 
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
-<a href="https://codeigniter.com" target="_blank" rel="noreferrer"> 
-<img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://graphql.org" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> 
-<a href="https://heroku.com" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> 
-<img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-   <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> 
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> 
-  <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=FF79C6&center=true&vCenter=true&width=500&lines=Hi+good+people!+I%27m+Achmad+Kelvin;I+build+web+apps+from+front+to+back;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+PHP" alt="Hi good people! I'm Achmad Kelvin. I build web apps from front to back." />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/achkelvin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTExNiAzSDEyYTguOTEgOC45MSAwIDAwLTkgOC44djEwNC40MmE4LjkxIDguOTEgMCAwMDkgOC43OGgxMDRhOC45MyA4LjkzIDAgMDA5LTguODFWMTEuNzdBOC45MyA4LjkzIDAgMDAxMTYgM3pNMzkuMTcgMTA3SDIxLjA2VjQ4LjczaDE4LjExem0tOS02Ni4yMWExMC41IDEwLjUgMCAxMTEwLjQ5LTEwLjUgMTAuNSAxMC41IDAgMDEtMTAuNTQgMTAuNDh6TTEwNyAxMDdIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M1Y0OC43M2gxNy4zNnY4aC4yNGMyLjQyLTQuNTggOC4zMi05LjQxIDE3LjEzLTkuNDFDMTAzLjYgNDcuMjggMTA3IDU5LjM1IDEwNyA3NXoiLz48L3N2Zz4=" alt="LinkedIn" /></a>
+  <a href="https://x.com/achkelvin"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/achkelvin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://medium.com/@achkelvin"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <img src="https://komarev.com/ghpvc/?username=achkelvin&label=Profile%20views&color=bd93f9&style=for-the-badge" alt="Profile views" />
+</p>
+
+## 👋 About me
+
+- 💻 Full-stack web developer: I build web apps end to end, from the interface down to the API and the database.
+- 🎓 Bachelor of Engineering in Informatics Engineering.
+- 📫 The best way to reach me is [LinkedIn](https://linkedin.com/in/achkelvin).
+
+## 🛠️ Tech stack
+
+| Area | Tools |
+| :-- | :-- |
+| **Front end** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,nextjs,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Redux, Next.js, Tailwind CSS, Bootstrap" /> |
+| **Back end** | <img src="https://skillicons.dev/icons?i=nodejs,express,php,graphql,py&theme=dark" alt="Node.js, Express, PHP, GraphQL, Python" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/codeigniter/codeigniter-plain.svg" height="48" alt="CodeIgniter" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=dark" alt="PostgreSQL, MySQL, MongoDB, SQLite" /> |
+| **Cloud &amp; DevOps** | <img src="https://skillicons.dev/icons?i=aws,azure,heroku,docker,git&theme=dark" alt="AWS, Azure, Heroku, Docker, Git" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=figma,postman&theme=dark" alt="Figma, Postman" /> |
+| **Also used** | <img src="https://skillicons.dev/icons?i=cpp,swift&theme=dark" alt="C++, Swift" /> |
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="170" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=achkelvin&theme=dracula&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,100:bd93f9&height=120&section=footer" alt="" width="100%" />
